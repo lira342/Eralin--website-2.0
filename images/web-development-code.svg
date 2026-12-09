@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081421" />
+      <stop offset="1" stop-color="#102335" />
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.55" stop-color="#2a9d8a" stop-opacity="0" />
+      <stop offset="1" stop-color="#2a9d8a" stop-opacity="0.9" />
+    </linearGradient>
+    <filter id="soft-focus">
+      <feGaussianBlur stdDeviation="0.45" />
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#screen)" />
+  <g
+    transform="rotate(-7 320 240)"
+    filter="url(#soft-focus)"
+    font-family="monospace"
+    font-size="27"
+  >
+    <text x="-42" y="48" fill="#dce8f1">Any time, anywhere</text>
+    <text x="-32" y="80">
+      <tspan fill="#53b8d5">&lt;!DOCTYPE html </tspan>
+      <tspan fill="#e78358">PUBLIC</tspan>
+    </text>
+    <text x="-20" y="112">
+      <tspan fill="#5bbdd4">&lt;html</tspan>
+      <tspan fill="#dce8f1"> xmlns=</tspan>
+      <tspan fill="#e88a60">"http://www.w3.org"</tspan>
+    </text>
+    <text x="-5" y="144">
+      <tspan fill="#5bbdd4">&lt;head</tspan>
+      <tspan fill="#dce8f1"> profile=</tspan>
+      <tspan fill="#e88a60">"http://gmpg.org"</tspan>
+    </text>
+    <text x="10" y="176">
+      <tspan fill="#5bbdd4">&lt;meta</tspan>
+      <tspan fill="#dce8f1"> http-equiv=</tspan>
+      <tspan fill="#e88a60">"Content-Type"</tspan>
+    </text>
+    <text x="22" y="208">
+      <tspan fill="#5bbdd4">&lt;title&gt;</tspan>
+      <tspan fill="#dce8f1">Website title</tspan>
+      <tspan fill="#5bbdd4">&lt;/title&gt;</tspan>
+    </text>
+    <text x="34" y="240">
+      <tspan fill="#5bbdd4">&lt;meta</tspan>
+      <tspan fill="#dce8f1"> name=</tspan>
+      <tspan fill="#e88a60">"generator"</tspan>
+      <tspan fill="#dce8f1"> content=</tspan>
+    </text>
+    <text x="47" y="272">
+      <tspan fill="#5bbdd4">&lt;link</tspan>
+      <tspan fill="#dce8f1"> rel=</tspan>
+      <tspan fill="#e88a60">"stylesheet"</tspan>
+      <tspan fill="#dce8f1"> href=</tspan>
+      <tspan fill="#e88a60">"style.css"</tspan>
+    </text>
+    <text x="62" y="304">
+      <tspan fill="#5bbdd4">&lt;main</tspan>
+      <tspan fill="#dce8f1"> class=</tspan>
+      <tspan fill="#e88a60">"portfolio"</tspan>
+      <tspan fill="#5bbdd4">&gt;</tspan>
+    </text>
+    <text x="78" y="336">
+      <tspan fill="#5bbdd4">&lt;section</tspan>
+      <tspan fill="#dce8f1"> class=</tspan>
+      <tspan fill="#e88a60">"project"</tspan>
+    </text>
+    <text x="92" y="368">
+      <tspan fill="#5bbdd4">&lt;h1&gt;</tspan>
+      <tspan fill="#dce8f1">Design and build</tspan>
+    </text>
+    <text x="108" y="400">
+      <tspan fill="#5bbdd4">&lt;p&gt;</tspan>
+      <tspan fill="#dce8f1">Digital experiences</tspan>
+    </text>
+  </g>
+  <rect width="640" height="480" fill="url(#fade)" />
+</svg>
